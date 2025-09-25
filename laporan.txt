@@ -1,0 +1,43 @@
+instalasi program syarat untuk aplikasi node js
+    - nodejs
+pembuatan aplikasi nextjs
+    syntax di terminal 
+    opsi pilihan untuk instalasi
+routing next js
+    routing statis: tida memakai []
+    routing dinamis: pakai []
+menggunakan api nextjs
+    api adalah application programing interface
+    fungsi: penghubung antara user dan server
+    method yg digunakan pada api ada get, read, update, delete
+praktek api method get
+    memahami fetching api di nextjs
+    format json yang diperoleh dengan method get:
+        -cara mengetahui response api
+        -cara lihat json format rapi
+        -array (api mockup)
+        -object (api quran)
+    api mockup
+    api jokes
+    api quran
+    api geography, suhu, timezone, currencies
+    menampilkan data spesifik dari api ke aplikasi praktek menggunakan aplikasi fullstack di nextjs
+    setup database:
+        schema database:
+            pembuatan tabel data
+            penentuan kolom dan typedata
+            primary key(patokan untuk data) dan uuid(universally unique identifier)
+        platform postgree mysql
+        library nextjs ke database
+    setup backend next js:
+        server action 
+        pembuatan endpoint untuk
+            crud
+    setup frontend nextjs:
+        instalasi framework
+        kkomponen table, button, form
+        validasi form
+        state management di react:
+            useState (dengan trigger) & useEffect (langsung tereksekusi atau sekali pake)
+    setup auth
+    setup payment gateway

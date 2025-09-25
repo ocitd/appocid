@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Link from "next/link";
+import { Toaster } from "sonner";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -23,11 +25,20 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body
+    <html lang="en" suppressHydrationWarning>
+      <body suppressHydrationWarning
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        {/* <div>
+          <Link href={"/"}>Home</Link>
+          <Link href={"/about"}>about</Link>
+          <Link href={"/contact"}>contact</Link>
+          <Link href={"/users"}>users</Link>
+          <Link href={"/apijoke"}>API Joke</Link>
+          <Link href={"/quranapi"}>API Quran</Link> 
+        </div> */}
         {children}
+        <Toaster />
       </body>
     </html>
   );
